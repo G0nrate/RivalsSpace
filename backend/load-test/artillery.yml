@@ -1,0 +1,46 @@
+config:
+  target: "http://localhost:3000"
+  phases:
+    - duration: 60
+      arrivalRate: 1
+      name: "Warm up"
+    - duration: 60
+      arrivalRate: 5
+      name: "Ramp up to 50 users"
+    - duration: 60
+      arrivalRate: 10
+      name: "Ramp up to 100 users"
+    - duration: 60
+      arrivalRate: 20
+      name: "Ramp up to 200 users"
+  defaults:
+    headers:
+      Content-Type: "application/json"
+  plugins:
+    ensure: {}
+    apdex: {}
+    metrics-by-endpoint: {}
+
+scenarios:
+  - name: "Get tournaments list"
+    flow:
+      - get:
+          url: "/api/tournaments"
+          capture:
+            - json: "$.tournaments[0].id"
+              as: "tournamentId"
+          
+  - name: "Get tournament details"
+    flow:
+      - get:
+          url: "/api/tournaments/{{ $processEnvironment.TOURNAMENT_ID || 'test-id' }}"
+          
+  - name: "Get cities list"
+    flow:
+      - get:
+          url: "/api/cities"
+          
+  - name: "Health check"
+    flow:
+      - get:
+          url: "/health"

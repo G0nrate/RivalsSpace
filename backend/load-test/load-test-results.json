@@ -1,0 +1,105 @@
+{
+  "startTime": "2026-05-12T10:28:26.912Z",
+  "tests": [
+    {
+      "endpoint": "/api/tournaments",
+      "users": 50,
+      "totalTime": "1006ms",
+      "averageTime": "7.74ms",
+      "maxTime": "68ms",
+      "requestsPerSecond": "49.70",
+      "completed": 50,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/cities",
+      "users": 50,
+      "totalTime": "1010ms",
+      "averageTime": "3.56ms",
+      "maxTime": "5ms",
+      "requestsPerSecond": "49.50",
+      "completed": 50,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/health",
+      "users": 50,
+      "totalTime": "1010ms",
+      "averageTime": "2.26ms",
+      "maxTime": "4ms",
+      "requestsPerSecond": "49.50",
+      "completed": 50,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/tournaments",
+      "users": 100,
+      "totalTime": "1004ms",
+      "averageTime": "6.68ms",
+      "maxTime": "23ms",
+      "requestsPerSecond": "99.60",
+      "completed": 100,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/cities",
+      "users": 100,
+      "totalTime": "998ms",
+      "averageTime": "3.56ms",
+      "maxTime": "7ms",
+      "requestsPerSecond": "100.20",
+      "completed": 100,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/health",
+      "users": 100,
+      "totalTime": "1004ms",
+      "averageTime": "2.23ms",
+      "maxTime": "5ms",
+      "requestsPerSecond": "99.60",
+      "completed": 100,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/tournaments",
+      "users": 200,
+      "totalTime": "1006ms",
+      "averageTime": "7.05ms",
+      "maxTime": "29ms",
+      "requestsPerSecond": "198.81",
+      "completed": 200,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/cities",
+      "users": 200,
+      "totalTime": "1006ms",
+      "averageTime": "3.46ms",
+      "maxTime": "8ms",
+      "requestsPerSecond": "198.81",
+      "completed": 200,
+      "errors": 0,
+      "errorRate": "0.00%"
+    },
+    {
+      "endpoint": "/api/health",
+      "users": 200,
+      "totalTime": "1003ms",
+      "averageTime": "2.42ms",
+      "maxTime": "5ms",
+      "requestsPerSecond": "199.40",
+      "completed": 200,
+      "errors": 0,
+      "errorRate": "0.00%"
+    }
+  ],
+  "endTime": "2026-05-12T10:28:54.039Z"
+}
